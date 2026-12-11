@@ -107,8 +107,41 @@
         <li>30 days of questions by email</li>
       </ul>
       <p class="fine">No monthly fee. It is yours to run afterwards; later help is billed by the hour.</p>
-      <a class="button" href="https://aura-citas.pages.dev/citas?idioma=en">Contact us</a>
+      <a class="button" href="#contact">Contact us</a>
     </article>
+  </div>
+</section>
+<section id="contact" class="band" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact us</h2>
+  <div class="contact">
+    <p class="contact-note">Tell us where you want nod to run and which mailbox you send from. We answer by email, usually within two working days.</p>
+    <form id="contact-form" action="https://aura-citas.pages.dev/formulario/web" method="post" novalidate>
+      <div class="field">
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      </div>
+      <div class="field">
+        <label for="f-company">Company <span class="optional">optional</span></label>
+        <input id="f-company" name="company" type="text" autocomplete="organization" maxlength="160">
+      </div>
+      <div class="field wide">
+        <label for="f-message">Message</label>
+        <textarea id="f-message" name="message" rows="5" maxlength="5000" required></textarea>
+      </div>
+      <div class="trap" aria-hidden="true">
+        <label for="f-gotcha">Leave this empty</label>
+        <input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="field wide send">
+        <button class="button" type="submit">Send message</button>
+        <p id="contact-status" class="status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="fine wide">Your message goes to Aura Media Consulting, the company behind nod, and is used only to answer you. <a href="https://auramediaconsulting.es/privacy">Privacy policy</a></p>
+    </form>
   </div>
 </section>
 </main>
@@ -118,5 +151,6 @@
   <p>Open source under AGPL-3.0. <a href="https://github.com/cryptoblinx/nod">Source</a> / <a href="https://github.com/cryptoblinx/nod/blob/main/docs/known-limitations.md">Known limitations</a> / <a href="https://github.com/cryptoblinx/nod/blob/main/SECURITY.md">Security</a></p>
   <p class="fine">Cold email is regulated and the rules differ by country. nod gives you the mechanisms; what you may send is your decision.</p>
 </footer>
+<script src="contact.js" defer></script>
 </body>
 </html>
